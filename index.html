@@ -48,26 +48,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav a{margin:0 16px 0 0}}
 @media(prefers-reduced-motion:no-preference){.chat{animation:up .7s ease-out both}@keyframes up{from{opacity:0;transform:translateY(14px)}}}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.price .card b{font-size:30px;display:block;margin:6px 0}
+.legal p,.legal li{color:var(--soft);font-size:15px}
+.legal h3{margin:22px 0 6px;font-size:18px}
+@media(max-width:860px){.price{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
 <div class="logo"><i></i>Mi copiloto</div>
-<nav><a href="#que-es">Qué es</a><a href="#contacto">Contacto</a></nav>
+<nav><a href="#que-es">Qué es</a><a href="#precios">Precios</a><a href="#condiciones">Condiciones</a><a href="#contacto">Contacto</a></nav>
 </div></header>
 <section class="band hero"><div class="wrap">
 <div>
-<h1>El asistente que encuentra la información de tu empresa por ti</h1>
-<p class="lead">Mi copiloto es un asistente digital por suscripción que ayuda a empresas y profesionales a consultar y gestionar su información en segundos, sin perder tiempo buscando.</p>
+<h1>Tu copiloto en Telegram para el día a día como conductor de autobús</h1>
+<p class="lead">Mi copiloto es un asistente por suscripción en Telegram para conductores de autobús urbano. Con tus propios datos del portal del empleado te avisa de tu turno, tus libres, tus cambios y tu nómina, sin que tengas que buscar nada.</p>
 <a class="btn" href="#contacto">Solicitar información</a>
 </div>
 <div class="chat" aria-label="Ejemplo de conversación con Mi copiloto">
 <div class="bar"><b></b>Mi copiloto</div>
 <div class="msgs">
-<div class="m u">¿Qué clientes tienen pedidos pendientes esta semana?</div>
-<div class="m a">Tienes 3 pedidos pendientes:<ul><li>Distribuciones Norte, vence el martes</li><li>Talleres Ruiz, vence el jueves</li><li>Grupo Alba, vence el viernes</li></ul></div>
-<div class="m u">Prepárame un resumen para el equipo.</div>
-<div class="m a">Hecho. Te lo dejo listo para copiar y enviar.</div>
+<div class="m a">🚌 Mañana tienes turno de 6:10 a 13:40.<ul><li>Coche asignado: 4779</li><li>Te releva un compañero a las 13:40</li></ul></div>
+<div class="m u">¿Cuántos libres me quedan este año?</div>
+<div class="m a">Te quedan 6 libres por pedir. El viernes 11 te hace puente con el fin de semana.</div>
 </div>
 <div class="note">Conversación de ejemplo.</div>
 </div>
@@ -75,13 +79,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="band" id="que-es"><div class="wrap">
 <h2>Qué hace Mi copiloto</h2>
 <div class="grid">
-<div class="card"><h3>Consulta</h3><p>Pregunta en lenguaje normal y obtén la respuesta a partir de la información de tu empresa.</p></div>
-<div class="card"><h3>Organiza</h3><p>Ayuda a ordenar y gestionar la información del día a día para que el equipo la tenga a mano.</p></div>
-<div class="card"><h3>Suscripción</h3><p>Servicio online por suscripción para empresas y profesionales. Sin instalaciones.</p></div>
+<div class="card"><h3>Tu turno y tus libres</h3><p>Te avisa del turno en cuanto se publica, te muestra tu calendario y te recuerda los plazos para pedir libres.</p></div>
+<div class="card"><h3>Cambios con compañeros</h3><p>Te ayuda a encontrar y cerrar cambios de turno o de libre y te confirma cuando quedan registrados.</p></div>
+<div class="card"><h3>Tu nómina</h3><p>Estima lo que vas a cobrar y revisa cada nómina para avisarte si falta algún plus.</p></div>
 </div>
 </div></section>
+<section class="band" id="precios"><div class="wrap">
+<h2>Precios</h2>
+<div class="price">
+<div class="card"><h3>Anual</h3><b>49 €/año</b><p>El más económico: equivale a 2 meses gratis.</p></div>
+<div class="card"><h3>Mensual</h3><b>4,99 €/mes</b><p>Los meses que quieras.</p></div>
+</div>
+<p class="lead" style="margin-top:20px">Precios con impuestos incluidos. Antes de pagar tienes <b>1 mes de prueba gratis</b>. El pago se hace con tarjeta a través de Stripe, de forma segura; nunca vemos ni guardamos los datos de tu tarjeta.</p>
+</div></section>
+<section class="band legal" id="condiciones"><div class="wrap">
+<h2>Condiciones del servicio</h2>
+<h3>Suscripción y renovación</h3>
+<p>La suscripción con tarjeta se renueva sola al final de cada periodo (mes o año) hasta que la canceles. Te avisamos 7 días antes de renovar la anual.</p>
+<h3>Cancelación</h3>
+<p>Puedes cancelar cuando quieras desde el propio bot, con un botón. Sigues teniendo el servicio hasta que acabe el periodo pagado y no se te vuelve a cobrar.</p>
+<h3>Reembolsos</h3>
+<p>Si te hemos cobrado por error o el servicio no te ha funcionado, escríbenos y te devolvemos el importe de ese periodo. Al cancelar ya no se te vuelve a cobrar.</p>
+<h3>Privacidad</h3>
+<p>Solo usamos tus datos para darte el servicio: no los vendemos ni los cedemos a nadie. Tu contraseña del portal se guarda cifrada. Puedes pedir que borremos todos tus datos en cualquier momento escribiendo al correo de contacto.</p>
+<h3>Aviso</h3>
+<p>Mi copiloto es un servicio independiente: no está vinculado ni patrocinado por ninguna empresa de transporte. La información que muestra es orientativa; lo que vale es lo que publique tu empresa.</p>
+</div></section>
 <section class="band contact" id="contacto"><div class="wrap">
-<div><h2>Contacto</h2><p>Escríbenos para información, altas o soporte.</p></div>
+<div><h2>Contacto</h2><p>Escríbenos para información, altas, soporte, cancelaciones o reembolsos.</p></div>
 <a class="mail" href="mailto:micopiloto.contacto@gmail.com">micopiloto.contacto@gmail.com</a>
 </div></section>
 <footer class="band"><div class="wrap">
